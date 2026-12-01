@@ -1,0 +1,4 @@
+interface:
+  display_name: "夏日动画插画"
+  short_description: "提炼夏日手绘动画画风，编写三类插画提示词，并支持照片转绘"
+  default_prompt: "请用 $summer-animation-prompts，根据我提供的主体、场景、动作或照片编写夏日动画插画提示词。"
